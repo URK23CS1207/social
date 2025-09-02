@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Campaign 2025</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(20, 20, 40, 0.6);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      z-index: 1000;
+    }
+
+    .navbar h1 {
+      font-size: 24px;
+      color: #00f5d4;
+      font-weight: bold;
+      text-shadow: 0 0 10px #00f5d4;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #00f5d4;
+      text-shadow: 0 0 10px #00f5d4;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+      color: #fff;
+      text-shadow: 0 0 15px #ff00c8, 0 0 25px #00f5d4;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #ddd;
+      margin-bottom: 30px;
+      max-width: 700px;
+    }
+
+    .hero .cta-btn {
+      background: #00f5d4;
+      color: #000;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #00f5d4;
+    }
+
+    .hero .cta-btn:hover {
+      background: #ff00c8;
+      color: #fff;
+      box-shadow: 0 0 20px #ff00c8;
+      transform: scale(1.05);
+    }
+
+    .cards-section {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 60px 40px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 20px;
+      width: 250px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #00f5d4;
+    }
+
+    .card img {
+      width: 60px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      color: #00f5d4;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .login-box {
+      position: fixed;
+      bottom: 40px;
+      right: 40px;
+      background: rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 20px;
+      width: 280px;
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255,255,255,0.3);
+      box-shadow: 0 0 20px rgba(0,245,212,0.4);
+    }
+
+    .login-box h3 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #00f5d4;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+    }
+
+    .login-box input::placeholder {
+      color: #bbb;
+    }
+
+    .login-box input:focus {
+      box-shadow: 0 0 10px #ff00c8;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: #00f5d4;
+      color: #000;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #00f5d4;
+    }
+
+    .login-box button:hover {
+      background: #ff00c8;
+      color: #fff;
+      box-shadow: 0 0 20px #ff00c8;
+    }
+
+    @media(max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+      }
+      .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+      .hero h2 {
+        font-size: 32px;
+      }
+      .hero p {
+        font-size: 15px;
+      }
+      .cards-section {
+        flex-direction: column;
+        align-items: center;
+      }
+      .login-box {
+        position: static;
+        margin: 20px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>Social Media Campaign 2025</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Highlights</a></li>
+      <li><a href="#">Join</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h2>Go Viral. Make an Impact.</h2>
+    <p>Join our 2025 Social Media Campaign to inspire, empower, and engage millions worldwide with your message.</p>
+    <button class="cta-btn">Start Your Campaign</button>
+  </section>
+
+  <section class="cards-section">
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+      <h3>Facebook</h3>
+      <p>Reach global audiences with stories, live events, and pages.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+      <h3>Instagram</h3>
+      <p>Boost engagement with reels, posts, and creative stories.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+      <h3>Twitter</h3>
+      <p>Spread trends with hashtags, viral tweets, and retweets.</p>
+    </div>
+  </section>
+
+  <div class="login-box">
+    <h3>Campaign Login</h3>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+</body>
+</html>
